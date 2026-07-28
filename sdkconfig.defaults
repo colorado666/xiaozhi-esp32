@@ -1,5 +1,5 @@
 # 媒体 MQTT/UDP 仍明文直连公网 IP。固件保持默认 TLS1.2，只改地址。
-CONFIG_OTA_URL="https://chat.beithing.com:60443/xiaozhi/ota/"
+CONFIG_OTA_URL="http://192.168.2.104:18080/xiaozhi/ota/"
 
 CONFIG_COMPILER_OPTIMIZATION_SIZE=y
 CONFIG_COMPILER_CXX_EXCEPTIONS=y
